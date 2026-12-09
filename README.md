@@ -69,13 +69,14 @@ Key activities include:
 Power-BI-Sales-Dashboard/
 │
 ├── Dataset/
-│   └── sales_dataset.csv
+│   └── sales.csv
 │
 ├── Dashboard/
-│   └── Sales_Dashboard.pbix
+│   └── PBI-Dashboard.pbix
 │
 ├── Images/
-│   └── dashboard-preview.png
+│   └── Dashboard_image.png
+│   └── Table_image.png
 │
 └── README.md
 ```
