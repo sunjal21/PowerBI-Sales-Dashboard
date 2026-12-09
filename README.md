@@ -6,7 +6,7 @@ An interactive Sales Analytics Dashboard built using **Microsoft Power BI** to a
 
 ### 1. Sales Dashboard Overview
 
-[![Watch Dashboard Demo](Images/Dashboard_image.png)](https://youtu.be/epp1zvr7kxQ)
+[![Watch Dashboard Demo](Image/Dashboard_image.png)](https://youtu.be/epp1zvr7kxQ)
 
 [**Watch Dashboard Video**](https://youtu.be/epp1zvr7kxQ)
 
@@ -14,7 +14,7 @@ An interactive Sales Analytics Dashboard built using **Microsoft Power BI** to a
 
 Explore the dataset structure, calculated columns, and data transformation process.
 
-[![Watch Table Demo](Images/Table_image.png)]
+[![Watch Table Demo](Image/Table_image.png)]
 
 [**Watch Data Table Video**](https://youtu.be/_mtvaB0WdzI)
 
