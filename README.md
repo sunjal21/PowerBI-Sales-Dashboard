@@ -18,9 +18,6 @@ Explore the dataset structure, calculated columns, and data transformation proce
 
 [**Watch Data Table Video**](https://youtu.be/_mtvaB0WdzI)
 
-## Dashboard Preview
-
-![Sales Analytics Dashboard](Images/Dashboard_image.png)
 
 ## Project Overview
 
